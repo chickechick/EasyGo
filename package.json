@@ -1,0 +1,20 @@
+{
+  "name": "easygo-contracts",
+  "version": "1.0.0",
+  "description": "Smart contract workspace for EasyGo Ethereum key-value storage service",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:ganache": "hardhat run scripts/deploy.js --network ganache",
+    "clean": "hardhat clean"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomiclabs/hardhat-waffle": "^2.0.6",
+    "chai": "^4.5.0",
+    "ethereum-waffle": "^3.4.4",
+    "hardhat": "^2.9.3"
+  }
+}

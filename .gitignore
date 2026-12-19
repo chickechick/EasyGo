@@ -1,0 +1,25 @@
+# Sensitive configuration & local deployment state
+.env
+config.json
+deployment.json
+contract-address.json
+
+# Go build outputs & test coverage
+bin/
+*.exe
+*.out
+coverage.html
+
+# Node / Hardhat
+node_modules/
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

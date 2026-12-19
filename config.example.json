@@ -1,0 +1,9 @@
+{
+  "listenAddr": ":8080",
+  "rpcURL": "http://127.0.0.1:7545",
+  "privateKey": "REPLACE_WITH_YOUR_PRIVATE_KEY_WITHOUT_OR_WITH_0X",
+  "contractAddress": "",
+  "deploymentFile": "deployment.json",
+  "abiPath": "",
+  "txTimeoutSeconds": 30
+}
